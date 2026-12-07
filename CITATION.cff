@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this software, data tables, or preprint, please cite it as below."
+title: "Dual ETAR/AT1R Versus Selective Endothelin-A Antagonism in Glomerular Disease: Transcriptomics, FAERS Safety, and Tri-Receptor Selectivity"
+type: software
+authors:
+  - family-names: "Bailey"
+    given-names: "Jacob M."
+    orcid: "https://orcid.org/0009-0000-6433-5772"
+    email: "jacob.michael.bailey@gmail.com"
+    affiliation: "Independent Researcher"
+version: "1.0.0"
+doi: "10.5281/zenodo.24943244"
+date-released: "2026-12-07"
+license: "MIT"
+repository-code: "https://github.com/jmbailey-bio/Endothelin-Receptor-Antagonists-Glomerular-Cardiorenal"
+keywords:
+  - EDNRA
+  - EDNRB
+  - AGTR1
+  - sparsentan
+  - FILSPARI
+  - atrasentan
+  - VANRAFIA
+  - IgA nephropathy
+  - focal segmental glomerulosclerosis
+  - FAERS pharmacovigilance
+  - Shrake-Rupley SASA

@@ -1,0 +1,21 @@
+gene,uniprot_acc,variant_label,ref_aa,canonical_pos,alt_aa,hg38_hgvs,rsid,clinvar_id,clinvar_significance,revel_score,cadd_phred,gnomad_af,structural_region,clinical_phenotype,curation_source,uniprot_ref_verified
+EDNRA,P25101,Y129F,Y,129,F,chr4:g.147486067A>T,rs786205230,190323,Pathogenic,0.744,25.0,,TM2_Orthosteric_Pocket,Mandibulofacial dysostosis with alopecia (MFDA; gain-of-function),UniProt+ClinVar,True
+EDNRA,P25101,Y129C,Y,129,C,chr4:g.147486067A>G,rs786205230,3337069,Uncertain significance,0.604,32.0,0.0,TM2_Orthosteric_Pocket,ClinVar VUS (multiallelic partner of Y129F at Tyr129),ClinVar,True
+EDNRA,P25101,E303K,E,303,K,chr4:g.147539823G>A,rs876657388,190324,Pathogenic,0.804,32.0,,TM6_Activation_Region,Mandibulofacial dysostosis with alopecia (MFDA; gain-of-function),UniProt+ClinVar,True
+EDNRA,P25101,R301C,R,301,C,chr4:g.147539817C>T,,2481291,Uncertain significance,0.757,35.0,,TM6_Activation_Region,Inborn genetic disease (ClinVar VUS; high REVEL),ClinVar,True
+EDNRA,P25101,S168L,S,168,L,chr4:g.147519933C>T,rs1224900173,520836,Uncertain significance,0.567,33.0,3.98518e-06,TM3_Pocket_Flank,Inborn genetic disease (ClinVar VUS),ClinVar,True
+EDNRA,P25101,F247L,F,247,L,chr4:g.147532696T>C,,3723185,Uncertain significance,0.491,24.5,,ECL2_TM5_Boundary,ClinVar VUS near ECL2/TM5,ClinVar,True
+EDNRA,P25101,R103M,R,103,M,chr4:g.147485989G>T,rs367891598,1517505,Uncertain significance,0.442,32.0,1.19298e-05,TM1_Helix,ClinVar VUS (TM1),ClinVar,True
+EDNRB,P24530,K161M,K,161,M,chr13:g.77918092T>A,,2706961,Likely pathogenic,0.471,34.0,,TM2_Polar_Anchor,WS4A/HSCR spectrum (Likely pathogenic at conserved Lys161 anchor),ClinVar,True
+EDNRB,P24530,H150P,H,150,P,chr13:g.77918125T>G,,2810375,Pathogenic,0.54,28.4,,TM2_Pocket_Wall,WS4A/HSCR spectrum (Pathogenic TM2 proline breaker),ClinVar,True
+EDNRB,P24530,A144V,A,144,V,chr13:g.77918143G>A,rs1879905079,3601072,Likely pathogenic,0.644,33.0,,TM2_Helix,Waardenburg syndrome type 4A (WS4A; Likely pathogenic),ClinVar,True
+EDNRB,P24530,A144S,A,144,S,chr13:g.77918144C>A,,3601071,Likely pathogenic,0.433,28.6,,TM2_Helix,Waardenburg syndrome type 4A (WS4A; Likely pathogenic),ClinVar,True
+EDNRB,P24530,A183G,A,183,G,chr13:g.77903543G>C,rs104894388,16634,Pathogenic,0.64,26.3,,TM3_Core,Waardenburg syndrome type 4A (WS4A; Pathogenic),UniProt+ClinVar,True
+EDNRB,P24530,W276C,W,276,C,chr13:g.77901181C>A,rs104894387,16633,risk factor; Pathogenic; Uncertain significance,0.891,29.8,0.0,TM5_Core,Hirschsprung disease type 2 (HSCR2; Mennonite founder),UniProt+ClinVar,True
+EDNRB,P24530,R319W,R,319,W,chr13:g.77900651G>A,rs200363611,3355065,Uncertain significance,0.895,29.8,1.59933e-05,ICL3_GProtein_Interface,Hirschsprung disease type 2 (HSCR2; high REVEL),UniProt+ClinVar,True
+AGTR1,P30556,R167Q,R,167,Q,chr3:g.148741535G>A,rs200184769,900269,Uncertain significance; Likely pathogenic,0.397,31.0,2.78896e-05,ECL2_TM4_Polar_Anchor,Renal tubular dysgenesis (ClinVar VUS at canonical Arg167 anchor),ClinVar,True
+AGTR1,P30556,T282M,T,282,M,chr3:g.148741880C>T,rs104893677,18067,Pathogenic,0.403,27.1,1.31437e-05,TM7_Pocket_Wall,Renal tubular dysgenesis (RTD; Pathogenic),UniProt+ClinVar,True
+AGTR1,P30556,R140H,R,140,H,chr3:g.148741454G>A,rs570056677,1685513,Pathogenic; Uncertain significance,0.683,33.0,3.22331e-05,ICL2_GProtein_Loop,"Essential hypertension, genetic (Pathogenic)",ClinVar,True
+AGTR1,P30556,R126*,R,126,*,chr3:g.148741411C>T,rs397514687,50207,Pathogenic; Likely pathogenic,,39.0,1.63769e-05,TM3_DRY_Motif,Renal tubular dysgenesis (RTD; Pathogenic nonsense),ClinVar,True
+AGTR1,P30556,L195P,L,195,P,chr3:g.148741619T>C,,1928694,Uncertain significance,0.488,25.1,,TM5_Pocket_Wall,ClinVar VUS in TM5 orthosteric wall,ClinVar,True
+AGTR1,P30556,C289W,C,289,W,chr3:g.148741902T>G,rs1064533,,Not_in_ClinVar,0.382,24.5,,TM7_Helix,dbSNP coding missense variant (TM7),UniProt+dbSNP,True

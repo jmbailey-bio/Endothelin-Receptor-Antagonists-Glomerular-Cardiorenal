@@ -1,0 +1,26 @@
+{
+  "schema_version": "1.0",
+  "certificate_id": "cert-a7e8b2a4ad62",
+  "issued_at_utc": "2026-12-07T15:38:23Z",
+  "topic_id": "ETAR-CARDIORENAL-ERA",
+  "project": "frontier-metabolic-cardiorenal",
+  "workspace": "2026-12-07-metabolic-etar-cardiorenal-era",
+  "pdf_filename": "Endothelin_Receptor_Antagonists_Glomerular_Cardiorenal_Preprint.pdf",
+  "pdf_sha256": "9756a388a745e4437f9b003912f562555dfcece58e60313c871a1c49d653464e",
+  "pdf_bytes": 3007446,
+  "preproof_lint_passed": true,
+  "rigor_score": 96,
+  "rigor_grade": "A+",
+  "proof_board": {
+    "proof1_forensics": "claudeAgent/claude-sonnet-5-5:xhigh",
+    "proof2_visual_pdf": "antigravity/gemini-4-neon:xhigh",
+    "proof3_reviewer2_pi": "antigravity/gemini-4-neon:xhigh",
+    "final_signoff": "claudeAgent/claude-sonnet-5-5:xhigh",
+    "independent_families": [
+      "antigravity",
+      "claudeagent"
+    ]
+  },
+  "certified": true,
+  "lint_excerpt": "{\n  \"passed\": true,\n  \"workspace\": \"2026-12-07-metabolic-etar-cardiorenal-era\",\n  \"critical_count\": 0,\n  \"warning_count\": 0,\n  \"checks_passed\": [\n    \"py_compile (6 scripts)\",\n    \"no_hardcoded_local_paths\",\n    \"no_leaked_secrets\",\n    \"gi"
+}
