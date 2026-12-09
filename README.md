@@ -3,7 +3,7 @@
 Passed internal AI review (2026-12-07).
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24943244.svg)](https://doi.org/10.5281/zenodo.24943244)
-[![Verified Reproducible](https://img.shields.io/badge/Verified-Reproducible-16a34a.svg)](PROOF_CERTIFICATE.json)
+[![Source and artifact checks](https://github.com/jmbailey-bio/Endothelin-Receptor-Antagonists-Glomerular-Cardiorenal/actions/workflows/verify.yml/badge.svg)](https://github.com/jmbailey-bio/Endothelin-Receptor-Antagonists-Glomerular-Cardiorenal/actions/workflows/verify.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 **Author:** Jacob M. Bailey (Independent Researcher, ORCID: [0009-0000-6433-5772](https://orcid.org/0009-0000-6433-5772))
@@ -13,7 +13,7 @@ Passed internal AI review (2026-12-07).
 
 ## Overview
 
-This repository provides a reproducible four-pillar translational pharmacology analysis contrasting dual ETAR/AT1R antagonism (**sparsentan**, FILSPARI; full IgAN approval + April 2026 FSGS expansion) against selective ETAR antagonism (**atrasentan**, VANRAFIA, approved without REMS; **ambrisentan**, LETAIRIS; **zibotentan**) and dual ETAR/ETBR comparators (**macitentan**, OPSUMIT; **bosentan**, TRACLEER):
+This repository provides a four-pillar translational pharmacology analysis contrasting dual ETAR/AT1R antagonism (**sparsentan**, FILSPARI; full IgAN approval + April 2026 FSGS expansion) against selective ETAR antagonism (**atrasentan**, VANRAFIA, approved without REMS; **ambrisentan**, LETAIRIS; **zibotentan**) and dual ETAR/ETBR comparators (**macitentan**, OPSUMIT; **bosentan**, TRACLEER):
 
 1. **Pillar 1 — Target Genetics, Clinical Trials, Mendelian Variants, and Zero-Overlap Human Transcriptomics** ([geo_etar_glomerular_atlas.py](geo_etar_glomerular_atlas.py)):
    - Fully paginated Open Targets Platform v4 queries across 12 targets (`EDNRA`, `EDNRB`, `EDN1`, `ECE1`, `AGTR1`, `ACE`, `ACE2`, `NPHS1`, `NPHS2`, `SLC5A2`, `NR3C2`, `ABCB11`; `23,101` target-disease pairs) and 7 MONDO disease ontologies.
