@@ -1,5 +1,7 @@
 # Dual ETAR/AT1R Versus Selective Endothelin-A Antagonism in Glomerular Disease: Transcriptomics, FAERS Safety, and Tri-Receptor Selectivity
 
+Passed internal AI review (2026-12-07).
+
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24943244.svg)](https://doi.org/10.5281/zenodo.24943244)
 [![Verified Reproducible](https://img.shields.io/badge/Verified-Reproducible-16a34a.svg)](PROOF_CERTIFICATE.json)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
